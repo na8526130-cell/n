@@ -1,0 +1,6 @@
+{
+  "name": "ABEMA Stream Extractor",
+  "description": "ABEMAの配信チャンネル・番組を検索し、HLS/DASHストリームURLや画質情報、CLIコマンドを抽出・解析するツール。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

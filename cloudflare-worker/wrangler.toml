@@ -1,0 +1,8 @@
+name = "abema-stream-relay"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# 本番利用時はこのアプリのオリジンURLに絞ることを推奨します
+# 例: ALLOWED_ORIGIN = "https://ais-dev-xxxx.run.app"
+ALLOWED_ORIGIN = "*"
